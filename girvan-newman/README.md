@@ -27,3 +27,6 @@ python main.py
 
 Xem [`demo.ipynb`](demo.ipynb)
 
+##  Girvan-Newman trên nhiều loại đồ thị đầu vào.
+
+Xem [`experiemnts.ipynb`](experiments.ipynb)
